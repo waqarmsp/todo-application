@@ -1,0 +1,152 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+/* Main Content */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #1e40af;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input,
+form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Buttons */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 3px;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+/* Filter Buttons */
+section div button {
+    margin-bottom: 15px;
+}
+
+/* Task List */
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background-color: #f8fafc;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 7px;
+    border-left: 4px solid #2563eb;
+}
+
+/* Priority Labels */
+li span:nth-of-type(1) {
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+li:nth-child(1) span:nth-of-type(1),
+li:nth-child(3) span:nth-of-type(1) {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+li:nth-child(2) span:nth-of-type(1) {
+    background-color: #fef3c7;
+    color: #d97706;
+}
+
+li:nth-child(4) span:nth-of-type(1),
+li:nth-child(5) span:nth-of-type(1) {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+/* Completed Task */
+li input:checked ~ span,
+li input:checked {
+    opacity: 0.6;
+}
+
+li input:checked {
+    accent-color: green;
+}
+
+li input:checked + span {
+    text-decoration: line-through;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #1e293b;
+    color: white;
+    padding: 20px;
+}
+
