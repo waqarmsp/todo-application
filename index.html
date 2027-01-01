@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize your day and stay productive!</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Add New Task</h2>
+
+            <form>
+                <label for="task">Task Title:</label>
+                <input type="text" id="task"
+                       placeholder="Enter your task">
+
+                <label for="due-date">Due Date:</label>
+                <input type="date" id="due-date">
+
+                <label for="priority">Priority:</label>
+                <select id="priority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="button">Add Task</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>My Tasks</h2>
+
+            <div>
+                <button type="button">All</button>
+                <button type="button">Active</button>
+                <button type="button">Completed</button>
+            </div>
+
+            <ul>
+                <li>
+                    <input type="checkbox">
+                    Complete HTML Assignment
+                    <span>High</span>
+                    <span>02 Jan 2027</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    Learn CSS Basics
+                    <span>Medium</span>
+                    <span>03 Jan 2027</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    Practice JavaScript
+                    <span>High</span>
+                    <span>04 Jan 2027</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" checked>
+                        <span>Create Project Folder</span>
+                            <span>Low</span>
+                    <span>01 Jan 2027</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    Read MERN Documentation
+                    <span>Low</span>
+                    <span>05 Jan 2027</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>My Daily Tasks &copy; 2027. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
